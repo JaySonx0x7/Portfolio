@@ -79,7 +79,7 @@ Meta Quest 2 / 3 / Pro · Hololens2 · Mobile 등 멀티 플랫폼 대응.
 
 
 ### (주)이즈파크 · VR/AR팀 · 대리
-2020.08 ~ 2023.09 (3년 2개월)
+2020.08 ~ 2023.10 (3년 3개월)
 
 Unity 기반 VR/AR 컨텐츠 11건 이상 납품.
 삼성 HMD Odyssey · Vive · Oculus · Hololens · NReal · Mobile 등 멀티 기기 대응.

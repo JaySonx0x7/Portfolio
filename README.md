@@ -12,7 +12,7 @@ jgson0711@gmail.com · 010-9020-6657
 
 - [제닉스로보틱스(주)](Experience/01_Zenix.md) · 선행기술센터 개발 1팀 · 대리 · 2025.04 ~ 재직중
 - [(주)버넥트](Experience/02_Verynect.md) · 유니니팀 · 팀원 · 2023.10 ~ 2025.04
-- [(주)이즈파크](Experience/03_Izpark.md) · VR/AR팀 · 대리 · 2020.08 ~ 2023.09
+- [(주)이즈파크](Experience/03_IsPark.md) · VR/AR팀 · 대리 · 2020.08 ~ 2023.10
 
 ---
 

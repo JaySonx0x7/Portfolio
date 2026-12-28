@@ -45,27 +45,27 @@ jgson0711@gmail.com · 010-9020-6657
 
 ### AR
 
-- [Kisti Work Bench 3차년도](Projects/2D/Kisti%20Work%20Bench%203차년도/Kisti%20Work%20Bench%203차년도%20148b61c0446780b0936bd7b8282a0f60.md) — VR/AR 저작·협업 플랫폼 (2024)
-- [국방산업발전대전 시가전](Projects/AR/국방산업발전대전%20시가전/국방산업발전대전%20시가전%20148b61c0446780d5b2fdfc9a85b7c2f3.md) — Hololens2 시가전 체험 (2024)
-- [철도기술연구원 3차년도](Projects/AR/철도기술연구원%203차년도/철도기술연구원%203차년도%20e4238abaaf404674b0c18051eb005661.md) — 지하철 화재 행동 요령 AR (2023)
-- [아이버스 통합 플랫폼](Projects/AR/아이버스%20통합%20플랫폼/아이버스%20통합%20플랫폼%20ca15207c332d44408a196eef00a05be4.md) — Metaverse Platform (2023)
-- [디지털 파빌리온 쇼룸](Projects/AR/디지털%20파빌리온%20쇼룸/디지털%20파빌리온%20쇼룸%20f9f260fad2204c91ae30c286ed4161d4.md) — 실감형 Hololens2 컨텐츠 (2022)
-- [AR 기반 태림 공정 시스템](Projects/AR/AR%20기반%20태림%20공정%20시스템/AR%20기반%20태림%20공정%20시스템%20602300f355bf47a6b0fb55494d2e6c76.md) — AR Foundation · Vuforia · Azure Spatial Anchor (2021)
-- [XR 기반의 체험형 스마트 학습 시뮬레이터](Projects/AR/XR%20기반의%20체험형%20스마트%20학습%20시뮬레이터/XR%20기반의%20체험형%20스마트%20학습%20시뮬레이터%209b107a052f944a598465c5676e869e86.md) — Passthrough · Hand Tracking (2021)
+- [Kisti Work Bench 3차년도](Projects/2D/Kisti%20Work%20Bench%203차년도.md) — VR/AR 저작·협업 플랫폼 (2024)
+- [국방산업발전대전 시가전](Projects/AR/국방산업발전대전%20시가전.md) — Hololens2 시가전 체험 (2024)
+- [철도기술연구원 3차년도](Projects/AR/철도기술연구원%203차년도.md) — 지하철 화재 행동 요령 AR (2023)
+- [아이버스 통합 플랫폼](Projects/AR/아이버스%20통합%20플랫폼.md) — Metaverse Platform (2023)
+- [디지털 파빌리온 쇼룸](Projects/AR/디지털%20파빌리온%20쇼룸.md) — 실감형 Hololens2 컨텐츠 (2022)
+- [AR 기반 태림 공정 시스템](Projects/AR/AR%20기반%20태림%20공정%20시스템.md) — AR Foundation · Vuforia · Azure Spatial Anchor (2021)
+- [XR 기반의 체험형 스마트 학습 시뮬레이터](Projects/AR/XR%20기반의%20체험형%20스마트%20학습%20시뮬레이터.md) — Passthrough · Hand Tracking (2021)
 
 ### VR
 
-- [KISTI Work Bench 2차년도](Projects/VR/Kisti%20workbench%202차년도/Kisti%20Work%20Bench%202차년도%20124a415f7a794a31ba146b5683cef2f9.md) — 멀티 플랫폼 협업 플랫폼 (2023)
-- [가상현실 원격 교육 훈련 시뮬레이터](Projects/VR/가상현실%20원격%20교육%20훈련%20시뮬레이터/가상현실%20원격%20교육%20훈련%20시뮬레이터%20c27efd9c312a43bfad859663d8e5d7dd.md) — 원격 교육 VR (2021 ~ 2022)
-- [VR/AR 기반 무인선박 체험 시스템](Projects/VR/VR·AR%20기반%20무인선박%20체험%20시스템%20구축/VR·AR%20기반%20무인선박%20체험%20시스템%20구축%20b51aa852e9ec4b22b6d38dffab2b569f.md) — Simulator ↔ Kiosk ↔ HMD UDP (2021)
-- [VR 가상제품 공간](Projects/VR/VR%20가상제품%20공간/VR%20가상제품%20공간%2055a37e6977844c8cb4a884d2c56ca4ac.md) — VR Room (2021)
-- [2020 XR 그랜드 챌린지](Projects/VR/2020%20XR%20그랜드%20챌린지/2020%20XR%20그랜드%20챌린지%20e119da960db647f591d02d19732a443f.md) — VR 화학 상황 (2020, 4위)
+- [KISTI Work Bench 2차년도](Projects/VR/Kisti%20Work%20Bench%202차년도.md) — 멀티 플랫폼 협업 플랫폼 (2023)
+- [가상현실 원격 교육 훈련 시뮬레이터](Projects/VR/가상현실%20원격%20교육%20훈련%20시뮬레이터.md) — 원격 교육 VR (2021 ~ 2022)
+- [VR/AR 기반 무인선박 체험 시스템](Projects/VR/VR·AR%20기반%20무인선박%20체험%20시스템%20구축.md) — Simulator ↔ Kiosk ↔ HMD UDP (2021)
+- [VR 가상제품 공간](Projects/VR/VR%20가상제품%20공간.md) — VR Room (2021)
+- [2020 XR 그랜드 챌린지](Projects/VR/2020%20XR%20그랜드%20챌린지.md) — VR 화학 상황 (2020, 4위)
 
 ### 2D / 3D
 
-- [부산항만공사 스마트 항만 물류 플랫폼](Projects/2D/부산항만%20공사%20스마트%20항만%20물류%20플랫폼/부산항만%20공사%20스마트%20항만%20물류%20플랫폼%20d708c0f813bb4f9091c51cd09d1f7e39.md) — 디지털 트윈 (2022 ~ 2023)
-- [3D Viewer](Projects/2D/3D%20Viewer/3D%20Viewer%20a3580522a57a47eba6d43dd5c7a70717.md) — 기계/설비 3D Viewer (2023)
-- [Fluffy Bird](Projects/2D/Fluffy%20Bird/Fluffy%20Bird%206e2e1eb5a7884f06844effaa712d5226.md) — 런게임 (2020)
+- [부산항만공사 스마트 항만 물류 플랫폼](Projects/2D/부산항만%20공사%20스마트%20항만%20물류%20플랫폼.md) — 디지털 트윈 (2022 ~ 2023)
+- [3D Viewer](Projects/2D/3D%20Viewer.md) — 기계/설비 3D Viewer (2023)
+- [Fluffy Bird](Projects/2D/Fluffy%20Bird.md) — 런게임 (2020)
 
 ---
 
